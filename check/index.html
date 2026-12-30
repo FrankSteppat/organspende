@@ -236,12 +236,26 @@ footer details,
   position: relative;
 }
 
+
+.top-links { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 14px; margin: 0 0 14px; }
+.top-links .back-top { margin: 0; }
+.x-post-link {
+  display: inline-flex; align-items: center; gap: 6px;
+  min-height: 44px; padding: 8px 14px; border-radius: 10px;
+  border: 1px solid var(--line); background: var(--card); color: var(--text);
+  font-size: 0.9rem; font-weight: 700; text-decoration: none;
+}
+.x-post-link:hover, .x-post-link:focus-visible { border-color: var(--afd); color: var(--afd); outline: none; }
+.x-post-link .x-arrow { color: var(--afd); }
 </style>
 </head>
 <body>
 
 <div class="wrap">
-  <a class="back-top" href="https://x.com/FrankSteppat">← @FrankSteppat</a>
+  <div class="top-links">
+    <a class="back-top" href="https://x.com/FrankSteppat">← @FrankSteppat</a>
+    <a class="x-post-link" href="https://x.com/FrankSteppat/status/2130760040181043503">Zum Beitrag auf X <span class="x-arrow" aria-hidden="true">→</span></a>
+  </div>
   <h1 class="sr">Abgeordneten-Check Organspende</h1>
   <p class="sub sr">Die Abstimmung zur Widerspruchslösung</p>
   <p class="stand sr">Namentliche Abstimmung, Drs. 21/7570</p>
