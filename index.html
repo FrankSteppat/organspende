@@ -195,6 +195,22 @@ footer a { color: var(--afd); }
 }
 .x-post-link:hover, .x-post-link:focus-visible { border-color: var(--afd); color: var(--afd); outline: none; }
 .x-post-link .x-arrow { color: var(--afd); }
+
+/* Medium-Artikel */
+.top-links .kopf-links { display: flex; flex-wrap: wrap; gap: 8px 10px; justify-content: flex-end; }
+.medium-link {
+  display: inline-flex; align-items: center; gap: 6px;
+  min-height: 44px; padding: 8px 14px; border-radius: 10px;
+  border: 1px solid #f2f2f2; background: #f2f2f2; color: #1C1F24;
+  font-size: 0.9rem; font-weight: 700; text-decoration: none; white-space: nowrap;
+}
+.medium-link:hover, .medium-link:focus-visible { background: #ffffff; border-color: #ffffff; color: #1C1F24; outline: none; }
+.medium-hinweis {
+  margin: 22px 0 0; padding: 18px 18px; border-radius: 14px;
+  background: var(--card); border: 1px solid var(--line); border-left: 4px solid #f2f2f2;
+}
+.medium-hinweis h2 { margin: 0 0 8px; font-size: 1.2rem; color: var(--text); }
+.medium-hinweis p { margin: 0 0 12px; color: var(--muted); line-height: 1.5; }
 </style>
 </head>
 <body>
@@ -202,7 +218,10 @@ footer a { color: var(--afd); }
 <div class="wrap">
   <div class="top-links">
     <a class="back-top" href="https://x.com/FrankSteppat">← @FrankSteppat</a>
-    <a class="x-post-link" href="https://x.com/FrankSteppat/status/2130760040181043503">Zum Beitrag auf X <span class="x-arrow" aria-hidden="true">→</span></a>
+    <div class="kopf-links">
+      <a class="x-post-link" href="https://x.com/FrankSteppat/status/2130760040181043503">Zum Beitrag auf X <span class="x-arrow" aria-hidden="true">→</span></a>
+      <a class="medium-link" href="https://medium.com/@frank.steppat/hirntote-sind-sterbende-keine-toten-e232d2d24fff">Artikel auf Medium lesen <span aria-hidden="true">→</span></a>
+    </div>
   </div>
   <h1 class="sr">Abgeordneten-Check Organspende</h1>
   <p class="sub sr">Die Abstimmung zur Widerspruchslösung</p>
@@ -231,6 +250,13 @@ footer a { color: var(--afd); }
   <style>#overview{display:none !important}</style>
   <div class="stats" id="stats"></div>
   <div class="list" id="list"></div>
+
+  <section class="medium-hinweis" id="medium" aria-labelledby="medium-titel">
+    <h2 id="medium-titel">Mein Artikel zum Thema auf Medium</h2>
+    <p>Mein Artikel „Hirntote sind Sterbende, keine Toten“ zur Abstimmung über die Widerspruchslösung vom 9. Dezember 2026 steht auf Medium.</p>
+    <a class="medium-link" href="https://medium.com/@frank.steppat/hirntote-sind-sterbende-keine-toten-e232d2d24fff">Artikel auf Medium lesen <span aria-hidden="true">→</span></a>
+  </section>
+
   <footer>
     Quelle: Deutscher Bundestag, Drs. 21/7570, namentliche Abstimmung Nr. 2 der 114. Sitzung am 9.12.2026 (3. Lesung, <a href="https://www.bundestag.de/resource/blob/1244200/20261209_2.pdf" style="color:inherit">PDF</a>, <a href="https://www.bundestag.de/resource/blob/1244212/20261209_2_xls.xlsx" style="color:inherit">XLSX</a>), sowie Abgeordneten- und Wahlkreisdaten der 21. Wahlperiode. Unterschriften: Stand 28.10.2026. Abstimmung: Stand 9.12.2026. „Nicht teilgenommen“ heißt: keine Stimme abgegeben. Gründe nennt die Liste nicht.
   
